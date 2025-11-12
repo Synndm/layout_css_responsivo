@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Synn Games - Personagens Favoritos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Synn Games</h1>
+        </div>
+        <div class="botao-menu">
+            <button type="button">Abrir menu</button>
+        </div>
+        <nav class="container">
+            <ul class="menu">
+                <li>
+                    <a href="#sobre">Sobre</a>
+                </li>
+                <li>
+                    <a href="#produtos">Nossos Personagens</a>
+                </li>
+            </ul>
+            <div class="clear"></div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <!-- Seção Sobre a Loja -->
+        <section id="sobre" class="sobre">
+            <img src="./assets/imagem 320x320.webp"
+                alt="Nosso personagem">
+            <div class="texto-justificado">
+                <h2>Sobre o Synn:</h2>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Necessitatibus accusamus voluptatibus ex dolores expedita nesciunt labore quis magni facilis odio alias dignissimos eos, omnis ad, vero fugiat tenetur explicabo aspernatur?</p>
+            </div>
+        </section>
+
+        <!-- Seção de Produtos -->
+        <section id="produtos">
+            <h2>Nossos NPC's</h2>
+            <div class="produtos">
+                <article class="produto">
+                    <div class="produto-imagem-container">
+                        <img src="./assets/imagem 320x320.webp" alt="npc swordmaster" />
+                    </div>
+                    <h3>Syndrome</h3>
+                    <p>O personagem mais fofo e carismático do mundo 2D de Synn (Pode te ajudar em momentos dificeis).</p>
+                    <button>Adicionar ao Carrinho</button>
+                </article>
+                <article class="produto">
+                    <div class="produto-imagem-container">
+                        <img src="./assets/imagem 320x320.webp" alt="npc lamina da alma" />
+                    </div>
+                    <h3>ImADuude</h3>
+                    <p>O personagem mais fofo e carismático do mundo 2D de Synn (Pode te ajudar em momentos dificeis).</p>
+                    <button>Adicionar ao Carrinho</button>
+                </article>
+                <article class="produto">
+                    <div class="produto-imagem-container">
+                        <img src="./assets/imagem 320x320.webp" alt="npc tank" />
+                    </div>
+                    <h3>Lamco WB</h3>
+                    <p>O personagem mais fofo e carismático do mundo 2D de Synn (Pode te ajudar em momentos dificeis).</p>
+                    <button>Adicionar ao Carrinho</button>
+                </article>
+                <article class="produto">
+                    <div class="produto-imagem-container">
+                        <img src="./assets/imagem 320x320.webp" alt="npc mago" />
+                    </div>
+                    <h3>Faby</h3>
+                    <p>O personagem mais fofo e carismático do mundo 2D de Synn (Pode te ajudar em momentos dificeis).</p>
+                    <button>Adicionar ao Carrinho</button>
+                </article>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Synn - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $('.botao-menu button').click(function () {
+                $('.menu').slideToggle();
+            })
+        })
+    </script>
+</body>
+
+</html>
